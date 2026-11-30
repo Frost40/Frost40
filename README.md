@@ -40,10 +40,10 @@ I build systems end to end: firmware for wearables and smart glasses, AI models 
 
 | Repository | Language | About |
 | :--- | :--- | :--- |
+| [`plaud-backend`](https://github.com/Frost40/plaud-backend) | Python | Local GPU transcription and diarization |
 | [`SousChef_DIMA`](https://github.com/Frost40/SousChef_DIMA) | Dart | Order-ahead cooking app: Flutter, Firebase, Stripe |
 | [`smart_scrolling`](https://github.com/Frost40/smart_scrolling) | Dart | Offline-first microlearning app |
 | [`Hypermedia_Polimi_24-25`](https://github.com/Frost40/Hypermedia_Polimi_24-25) | Vue | Nuxt 3 wellness studio site |
-| [`plaud-backend`](https://github.com/Frost40/plaud-backend) | Python | Local GPU transcription and diarization |
 | [`BasicRolePlay_TelegramBot`](https://github.com/Frost40/BasicRolePlay_TelegramBot) | Python | Telegram role-play bot |
 | [`BarbieriDiLorenzo`](https://github.com/Frost40/BarbieriDiLorenzo) | Java | Internship matching platform |
 | [`Fake_News_Detector`](https://github.com/Frost40/Fake_News_Detector) | Jupyter Notebook | Fake news classification |
